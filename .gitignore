@@ -1,0 +1,32 @@
+# 构建目录
+build/
+*/build/
+cmake-build-*/
+
+# 编译产物
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# 符号文件和调试信息
+*.sym
+*.debug
+symbols/
+
+# 崩溃转储文件
+*.dmp
+*.dmp.*
+*.core
+core.*
+
+# IDE和编辑器文件
+.vscode/
+.idea/
+
+# 依赖项目目录
+src/third_party/breakpad/
